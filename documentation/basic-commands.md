@@ -196,3 +196,8 @@ Example:
 du -sh documentation
 
 The -s option provides a summary and -h displays the size in human-readable format.
+
+
+## Practiced on Linux Commands Branch
+
+This branch was created to practice Git branching and Linux command documentation.
