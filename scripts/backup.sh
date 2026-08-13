@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# Creates a compressed backup of the ubuntu-linux-practice repository
+
 SOURCE="$HOME/ubuntu-linux-practice"
 BACKUP_DIR="$HOME/linux-backups"
 
